@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-drawing"
+version = "0.1.0"
+description = "画画：提示词生成 SVG 海报的本地确定性绘图工具与绘图 Prompt 模板"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_drawing"]
